@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="uk" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Погода та Нотатки</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <style>
+body {
+  background-image: url("https://itpride.net/content/media/rainy-gif.gif");
+  
+  background-size: cover;
+  
+  background-repeat: no-repeat;
+  
+  background-position: center;
+  
+  background-attachment: fixed;
+}
+</style>
+
+<div class="container">
+    <div class="controls">
+        <div>
+            <label id="lang-label" for="lang-select">Мова:</label>
+            <select id="lang-select">
+                <option value="ua">Українська</option>
+                <option value="en">English</option>
+            </select>
+        </div>
+        <div>
+            <label id="theme-label" for="theme-select">Тема:</label>
+            <select id="theme-select">
+                <option value="light">Світла</option>
+                <option value="dark">Темна</option>
+            </select>
+        </div>
+    </div>
+
+    <div class="card">
+        <h2 id="weather-title">Погода</h2>
+        <div class="row">
+            <input type="text" id="city-input" placeholder="Місто">
+            <button id="weather-btn" type="button">Пошук</button>
+        </div>
+        <div id="weather-display"></div>
+    </div>
+
+    <div class="card">
+        <h2 id="notes-title">Нотатки</h2>
+        <textarea id="note-input" placeholder="Напишіть щось..."></textarea>
+        <div class="row">
+            <button id="save-btn" type="button">Зберегти</button>
+            <button id="clear-btn" class="secondary" type="button">Очистити</button>
+        </div>
+        <div id="notes-container"></div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
